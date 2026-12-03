@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f8;
+    color: #1c2d45;
+    min-height: 100vh;
+}
+
+.main-header {
+    background: linear-gradient(135deg, #102c54, #2465a5);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.main-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.main-header p {
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 35px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.form-section,
+.preview-section {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-section h2,
+.preview-section h2 {
+    color: #173b70;
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5e0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #2465a5;
+}
+
+button {
+    border: none;
+    padding: 13px 18px;
+    border-radius: 8px;
+    background: #174b85;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0d315d;
+}
+
+#generateBtn {
+    width: 100%;
+}
+
+.id-card {
+    width: 100%;
+    max-width: 340px;
+    min-height: 460px;
+    margin: auto;
+    border: 2px solid #174b85;
+    border-radius: 16px;
+    overflow: hidden;
+    background: white;
+    text-align: center;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #102c54, #2465a5);
+    color: white;
+    padding: 22px 12px;
+}
+
+.card-header h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.card-header p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-body {
+    padding: 20px 15px;
+}
+
+#cardPhoto {
+    width: 110px;
+    height: 120px;
+    object-fit: cover;
+    border: 3px solid #2465a5;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.card-body h2 {
+    color: #173b70;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.card-body p {
+    text-align: left;
+    margin: 9px 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.card-footer {
+    background: #edf3fa;
+    color: #174b85;
+    padding: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 15px auto 5px;
+}
+
+#qrcode img {
+    max-width: 90px;
+}
+
+.card-actions {
+    text-align: center;
+}
+
+.card-actions button {
+    margin: 15px 5px 0;
+}
+
+#resetBtn {
+    background: #64748b;
+}
+
+@media (max-width: 750px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .main-header h1 {
+        font-size: 25px;
+    }
+}
+/* PREMIUM DESIGN UPGRADE */
+
+body {
+    background: linear-gradient(135deg, #eaf0fa, #dce7f5);
+}
+
+.main-header {
+    background: linear-gradient(120deg, #071b3a, #174b85, #2878b9);
+    padding: 45px 15px;
+    box-shadow: 0 5px 20px rgba(7, 27, 58, 0.2);
+}
+
+.main-header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+
+.main-header p {
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.form-section,
+.preview-section {
+    border: 1px solid #e0e8f2;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(25, 55, 95, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-section:hover,
+.preview-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 40px rgba(25, 55, 95, 0.16);
+}
+
+.form-section h2,
+.preview-section h2 {
+    font-size: 23px;
+    letter-spacing: 0.4px;
+}
+
+form input {
+    padding: 14px;
+    border: 1px solid #d5dfec;
+    background: #f9fbff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    background: white;
+    border-color: #2878b9;
+    box-shadow: 0 0 0 3px rgba(40, 120, 185, 0.12);
+}
+
+button {
+    background: linear-gradient(135deg, #123d70, #2878b9);
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(23, 75, 133, 0.18);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #092b53, #174b85);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(23, 75, 133, 0.25);
+}
+
+.id-card {
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(16, 44, 84, 0.18);
+    outline: 1px solid #d7e2ef;
+    outline-offset: 4px;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #071b3a, #174b85, #2878b9);
+    padding: 25px 12px;
+}
+
+.card-body {
+    padding: 24px 18px;
+}
+
+#cardPhoto {
+    border: 4px solid #dce9f7;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(16, 44, 84, 0.15);
+}
+
+.card-footer {
+    background: linear-gradient(90deg, #e6eff9, #f4f8fd);
+    color: #123d70;
+}
+
+#resetBtn {
+    background: linear-gradient(135deg, #64748b, #475569);
+}
+
+@media (max-width: 750px) {
+    .main-header h1 {
+        font-size: 27px;
+    }
+
+    .form-section,
+    .preview-section {
+        padding: 20px;
+    }
+}
+
